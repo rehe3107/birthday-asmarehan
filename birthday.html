@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Asmarehan ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Poppins:wght@300;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff5fa2,#ff9ac9,#ffd8ea);
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:450px;
+padding:35px;
+text-align:center;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(15px);
+border-radius:30px;
+box-shadow:0 0 30px hotpink;
+position:relative;
+z-index:2;
+}
+
+h1{
+font-family:'Alex Brush',cursive;
+font-size:65px;
+color:white;
+text-shadow:0 0 20px deeppink;
+}
+
+h2{
+color:white;
+font-size:32px;
+margin:15px 0;
+}
+
+p{
+color:white;
+font-size:20px;
+line-height:1.8;
+}
+
+button{
+margin-top:30px;
+padding:15px 40px;
+border:none;
+border-radius:40px;
+background:#ff1493;
+color:white;
+font-size:20px;
+cursor:pointer;
+box-shadow:0 0 20px hotpink;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:fall 7s linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div style="font-size:55px;">👑</div>
+
+<h1>Asmarehan ❤️</h1>
+
+<h2>🎂 Happy 19th Birthday 🎂</h2>
+
+<p>
+31 July 💖<br><br>
+May Allah always keep you smiling,<br>
+healthy and happy.<br><br>
+I Love You Forever ❤️
+</p>
+
+<button onclick="window.location.href='letter.html'">
+Next ❤️
+</button>
+
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="💖";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDelay=Math.random()*7+"s";
+
+document.body.appendChild(h);
+
+}
+
+</script>
+
+</body>
+</html>

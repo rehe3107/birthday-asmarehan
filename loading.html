@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Loading...</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(135deg,#ff4f9f,#ff89c2,#ffd4e8);
+
+overflow:hidden;
+
+font-family:Poppins,sans-serif;
+
+}
+
+.box{
+
+text-align:center;
+
+}
+
+h1{
+
+font-family:'Alex Brush',cursive;
+
+font-size:90px;
+
+color:white;
+
+text-shadow:0 0 20px deeppink;
+
+}
+
+p{
+
+color:white;
+
+font-size:22px;
+
+margin:20px 0;
+
+}
+
+.bar{
+
+width:320px;
+
+height:12px;
+
+background:#ffffff55;
+
+border-radius:20px;
+
+overflow:hidden;
+
+margin:auto;
+
+}
+
+.fill{
+
+width:0;
+
+height:100%;
+
+background:white;
+
+animation:load 3s linear forwards;
+
+}
+
+@keyframes load{
+
+from{width:0;}
+
+to{width:100%;}
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:25px;
+
+animation:fall 6s linear infinite;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-100px);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(110vh);
+
+opacity:0;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<div style="font-size:55px;">👑</div>
+
+<h1>Asmarehan ❤️</h1>
+
+<p>Loading Your Surprise...</p>
+
+<div class="bar">
+
+<div class="fill"></div>
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<35;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="💖";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(h);
+
+}
+
+setTimeout(()=>{
+
+window.location.href="love.html";
+
+},3000);
+
+</script>
+
+</body>
+</html>

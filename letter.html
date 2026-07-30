@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Letter ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff4fa3,#ff8fc8,#ffd6ea);
+font-family:Poppins,sans-serif;
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:700px;
+padding:40px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+border-radius:30px;
+box-shadow:0 0 30px hotpink;
+text-align:center;
+z-index:2;
+}
+
+.crown{
+font-size:55px;
+}
+
+h1{
+font-family:'Alex Brush',cursive;
+font-size:75px;
+color:white;
+text-shadow:0 0 15px deeppink;
+margin:10px 0;
+}
+
+p{
+margin-top:20px;
+font-size:20px;
+color:white;
+line-height:1.9;
+}
+
+button{
+margin-top:35px;
+padding:15px 40px;
+border:none;
+border-radius:40px;
+background:#ff1493;
+color:white;
+font-size:20px;
+cursor:pointer;
+box-shadow:0 0 20px hotpink;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.07);
+}
+
+.heart{
+position:absolute;
+font-size:22px;
+animation:fall 8s linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="crown">👑</div>
+
+<h1>Asmarehan ❤️</h1>
+
+<p>
+
+My Dearest Mano ❤️
+
+<br><br>
+
+Happy 19th Birthday My Love. 💖
+
+<br><br>
+
+You are my happiness, my peace,
+my smile and my favourite person.
+
+<br><br>
+
+Thank you for coming into my life.
+
+<br><br>
+
+I pray Allah blesses you with endless happiness,
+good health and beautiful memories.
+
+<br><br>
+
+No matter what happens,
+
+I will always Love You Forever. ❤️
+
+<br><br>
+
+Forever Yours,
+
+<br>
+
+❤️ Rehan ❤️
+
+</p>
+
+<button onclick="window.location.href='final.html'">
+
+Final Surprise 🎁
+
+</button>
+
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="💖";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDelay=Math.random()*8+"s";
+
+document.body.appendChild(h);
+
+}
+
+</script>
+
+</body>
+</html>

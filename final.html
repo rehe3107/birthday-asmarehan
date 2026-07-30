@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Asmarehan ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+overflow-x:hidden;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff4fa3,#ff82c3,#ffd8ea);
+}
+
+.petal{
+position:fixed;
+top:-50px;
+font-size:24px;
+pointer-events:none;
+animation:petalFall linear infinite;
+z-index:2;
+}
+
+@keyframes petalFall{
+
+0%{
+transform:translateY(-50px) rotate(0deg);
+opacity:1;
+}
+
+100%{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+.container{
+width:90%;
+max-width:650px;
+padding:40px;
+text-align:center;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(18px);
+border-radius:30px;
+box-shadow:0 0 35px rgba(255,20,147,.5);
+position:relative;
+z-index:5;
+}
+
+.couple{
+display:block;
+width:150px;
+height:auto;
+margin:15px auto;
+border-radius:20px;
+filter:drop-shadow(0 0 15px white);
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-10px);
+}
+}
+
+.crown{
+font-size:55px;
+margin-bottom:10px;
+}
+
+h1{
+font-family:'Alex Brush',cursive;
+font-size:80px;
+color:#fff;
+text-shadow:0 0 18px deeppink;
+margin-bottom:10px;
+animation: glow 2s ease-in-out infinite alternate;
+}
+
+h2{
+font-size:34px;
+color:#fff;
+margin-bottom:15px;
+}
+
+.age{
+font-size:22px;
+font-weight:bold;
+color:white;
+margin-bottom:20px;
+}
+
+.cake{
+font-size:75px;
+margin:15px 0;
+animation:bounce 2s infinite;
+}
+
+.message{
+font-size:20px;
+line-height:1.8;
+color:white;
+margin-top:20px;
+}
+
+.buttons{
+margin-top:35px;
+}
+
+button{
+padding:15px 35px;
+margin:10px;
+border:none;
+border-radius:40px;
+background:#ff1493;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 0 18px hotpink;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:absolute;
+font-size:22px;
+animation:fall linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+
+0%{
+transform:translateY(-100px);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+
+}
+
+@keyframes bounce{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-12px);
+}
+
+}
+
+
+
+
+.sparkle{
+position:absolute;
+font-size:18px;
+animation:spark 3s linear infinite;
+pointer-events:none;
+}
+
+@keyframes spark{
+
+0%{
+transform:translateY(0) scale(0);
+opacity:0;
+}
+
+50%{
+opacity:1;
+transform:translateY(-50px) scale(1);
+}
+
+100%{
+opacity:0;
+transform:translateY(-120px) scale(0);
+}
+
+}
+
+
+
+.balloon{
+position:absolute;
+bottom:-150px;
+font-size:55px;
+animation:fly 12s linear infinite;
+pointer-events:none;
+}
+
+@keyframes fly{
+
+0%{
+transform:translateY(0);
+opacity:0;
+}
+
+10%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-130vh);
+opacity:0;
+}
+
+}
+
+.firework{
+position:fixed;
+font-size:60px;
+pointer-events:none;
+z-index:9999;
+animation:boom 2s ease-out forwards;
+filter:drop-shadow(0 0 20px gold);
+}
+
+@keyframes boom{
+
+0%{
+transform:scale(0);
+opacity:1;
+}
+
+100%{
+transform:scale(4);
+opacity:0;
+}
+
+}
+
+#fireworks{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:1;
+animation: zoomIn 1.5s ease;
+}
+
+
+
+@keyframes glow{
+
+0%{
+text-shadow:
+0 0 10px #ff1493,
+0 0 20px #ff1493,
+0 0 30px #ff1493;
+}
+
+100%{
+text-shadow:
+0 0 20px #ffffff,
+0 0 40px #ff69b4,
+0 0 60px #ff1493;
+}
+
+}
+
+.bigHeart{
+font-size:70px;
+margin:15px 0;
+animation:heartbeat 1s infinite;
+filter:drop-shadow(0 0 20px #ff1493);
+}
+
+@keyframes heartbeat{
+
+0%{
+transform:scale(1);
+}
+
+25%{
+transform:scale(1.2);
+}
+
+50%{
+transform:scale(1);
+}
+
+75%{
+transform:scale(1.25);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+#welcome{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#ff1493,#ff69b4,#ffd1e8);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:99999;
+color:white;
+animation:fadeOut 3s forwards;
+animation-delay:3s;
+}
+
+#welcome h1{
+font-size:60px;
+margin:10px;
+}
+
+#welcome h2{
+font-size:40px;
+margin:10px;
+}
+
+#welcome h3{
+font-size:55px;
+font-family:'Alex Brush',cursive;
+margin:10px;
+}
+
+@keyframes fadeOut{
+
+to{
+
+opacity:0;
+visibility:hidden;
+
+}
+
+}
+
+@keyframes zoomIn{
+
+0%{
+transform:scale(0.5);
+opacity:0;
+}
+
+100%{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+#countdown{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:120px;
+font-weight:bold;
+color:white;
+text-shadow:0 0 30px #ff1493;
+z-index:99999;
+display:none;
+animation:pop .8s;
+}
+
+@keyframes pop{
+
+0%{
+transform:translate(-50%,-50%) scale(0);
+opacity:0;
+}
+
+50%{
+transform:translate(-50%,-50%) scale(1.3);
+opacity:1;
+}
+
+100%{
+transform:translate(-50%,-50%) scale(1);
+opacity:1;
+}
+
+}
+
+.couple{
+display:block;
+width:150px;
+margin:15px auto;
+}
+
+@media (max-width:768px){
+
+.container{
+width:95%;
+padding:20px;
+}
+
+h1{
+font-size:48px;
+}
+
+h2{
+font-size:24px;
+}
+
+.age{
+font-size:18px;
+}
+
+.message{
+font-size:16px;
+}
+
+.cake{
+font-size:55px;
+}
+
+.couple{
+width:120px;
+}
+
+button{
+width:100%;
+margin:8px 0;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <div id="welcome">
+
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<h2>My Love ❤️</h2>
+
+<h3>Asmarehan</h3>
+
+</div>
+
+<canvas id="fireworks"></canvas>
+
+<div id="countdown"></div>
+
+<div class="bg-hearts"></div>
+
+<div class="container">
+
+<div class="crown">👑</div>
+
+<h1>Asmarehan ❤️</h1>
+
+
+<div class="bigHeart">❤️</div>
+
+<h2>🎂 Happy 19th Birthday 🎂</h2>
+
+<p class="age">
+31 July • 19 Years
+</p>
+
+<div class="cake">
+🎂
+</div>
+
+<img src="couple.png" class="couple">
+
+<p class="message" id="typing"></p>
+
+Happy Birthday My Love ❤️
+
+<br><br>
+
+May Allah always keep you smiling,
+healthy and successful.
+
+<br><br>
+
+You are My Mano,
+Meri Jaan,
+My Teddy Bear,
+Mera Bacha
+and My Sexxy Wifee. 💖
+
+<br><br>
+
+Forever Yours
+
+<br>
+
+❤️ Rehan ❤️
+
+</p>
+
+<div class="buttons">
+
+<button id="musicBtn">
+🎵 Play Music
+</button>
+
+<button id="surpriseBtn">
+🎁 Final Surprise
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+// 💖 Floating Hearts
+
+for(let i=0;i<50;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML=["💖","💕","💗","💘"][Math.floor(Math.random()*4)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(18+Math.random()*25)+"px";
+
+heart.style.animationDuration=(5+Math.random()*6)+"s";
+
+heart.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(heart);
+
+}
+
+// 🎵 Music Button
+
+let playing=false;
+
+const music=new Audio("music.mp3");
+
+music.loop=true;
+window.addEventListener("load", () => {
+    music.play().catch(() => {
+        console.log("Autoplay blocked by browser");
+    });
+});
+
+document.getElementById("musicBtn").onclick=function(){
+
+if(!playing){
+
+music.play();
+
+this.innerHTML="⏸ Pause Music";
+
+playing=true;
+
+}else{
+
+music.pause();
+
+this.innerHTML="🎵 Play Music";
+
+playing=false;
+
+}
+
+};
+
+// 🎁 Final Surprise
+
+document.getElementById("surpriseBtn").onclick = function(){
+
+    confetti();
+
+    // fireworks.js ka rocket launch
+    for(let i = 0; i < 15; i++){
+
+        setTimeout(() => {
+
+            rockets.push(new Rocket());
+
+        }, i * 200);
+
+    }
+
+    setTimeout(() => {
+
+        alert("❤️ Happy 19th Birthday Asmarehan ❤️\n\nForever Yours ❤️ Rehan ❤️");
+
+    }, 3500);
+
+};
+
+// 🎉 Confetti
+
+function confetti(){
+
+for(let i=0;i<120;i++){
+
+let c=document.createElement("div");
+
+c.innerHTML=["🎉","✨","💖","🎊"][Math.floor(Math.random()*4)];
+
+c.style.position="fixed";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.top="-20px";
+
+c.style.fontSize=(15+Math.random()*20)+"px";
+
+c.style.transition="5s linear";
+
+document.body.appendChild(c);
+
+setTimeout(()=>{
+
+c.style.transform="translateY(120vh) rotate(720deg)";
+
+},50);
+
+setTimeout(()=>{
+
+c.remove();
+
+},5000);
+
+}
+
+}
+
+document.getElementById("surpriseBtn").addEventListener("click",function(){
+
+confetti();
+
+});
+
+// ✨ Floating Sparkles
+
+for(let i=0;i<40;i++){
+
+let s=document.createElement("div");
+
+s.className="sparkle";
+
+s.innerHTML=["✨","⭐","🌟"][Math.floor(Math.random()*3)];
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+s.style.animationDuration=(2+Math.random()*3)+"s";
+
+s.style.animationDelay=Math.random()*3+"s";
+
+document.body.appendChild(s);
+
+}
+
+// 🎈 Floating Balloons
+
+const balloons=["🎈","🎈","🎈","🎈","🎈"];
+
+for(let i=0;i<12;i++){
+
+let b=document.createElement("div");
+
+b.className="balloon";
+
+b.innerHTML=balloons[Math.floor(Math.random()*balloons.length)];
+
+b.style.left=Math.random()*100+"vw";
+
+b.style.animationDelay=(Math.random()*10)+"s";
+
+b.style.fontSize=(45+Math.random()*30)+"px";
+
+document.body.appendChild(b);
+
+}
+
+// 🎈 Floating Balloons
+
+const balloonEmoji = ["🎈","🎈","🎈","🎈","🎈"];
+
+for(let i=0;i<12;i++){
+
+let b=document.createElement("div");
+
+b.className="balloon";
+
+b.innerHTML=balloonEmoji[Math.floor(Math.random()*balloonEmoji.length)];
+
+b.style.left=Math.random()*100+"vw";
+
+b.style.animationDelay=Math.random()*10+"s";
+
+b.style.animationDuration=(8+Math.random()*6)+"s";
+
+b.style.fontSize=(40+Math.random()*30)+"px";
+
+document.body.appendChild(b);
+
+}
+
+
+
+// 🌹 Falling Rose Petals
+
+for(let i = 0; i < 25; i++){
+
+    let petal = document.createElement("div");
+
+    petal.className = "petal";
+
+    petal.innerHTML = "🌹";
+
+    petal.style.left = Math.random() * 100 + "vw";
+
+    petal.style.animationDuration = (6 + Math.random() * 6) + "s";
+
+    petal.style.animationDelay = Math.random() * 6 + "s";
+
+    document.body.appendChild(petal);
+
+}
+
+
+// 🎊 Grand Countdown
+
+const countdown = document.getElementById("countdown");
+
+const numbers = ["3","2","1","🎉 Happy Birthday ❤️"];
+
+function startCountdown(){
+
+    let i = 0;
+
+    countdown.style.display = "block";
+
+    const timer = setInterval(()=>{
+
+        countdown.innerHTML = numbers[i];
+
+        countdown.style.animation = "none";
+        countdown.offsetHeight;
+        countdown.style.animation = "pop .8s";
+
+        i++;
+
+        if(i >= numbers.length){
+
+            clearInterval(timer);
+
+            setTimeout(()=>{
+
+                countdown.style.display="none";
+
+            },1000);
+
+        }
+
+    },1000);
+
+}
+
+// Auto start after page opens
+
+window.addEventListener("load",()=>{
+
+    setTimeout(()=>{
+
+        startCountdown();
+
+    },2000);
+
+});
+
+</script>
+
+
+
+</script>
+
+<script src="fireworks.js"></script>
+
+</body>
+</html>

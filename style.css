@@ -1,0 +1,88 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff4f9f,#ff89c2,#ffc6e3);
+overflow:hidden;
+}
+
+.pin-page{
+text-align:center;
+}
+
+.logo .heart{
+font-size:45px;
+}
+
+.logo .crown{
+font-size:50px;
+margin-top:-10px;
+}
+
+.logo h1{
+font-size:80px;
+color:#fff;
+font-family:'Alex Brush',cursive;
+text-shadow:0 0 20px deeppink;
+}
+
+.logo p{
+color:white;
+font-size:20px;
+margin-top:10px;
+margin-bottom:30px;
+}
+
+.pin-dots{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-bottom:30px;
+}
+
+.pin-dots span{
+width:18px;
+height:18px;
+border-radius:50%;
+background:white;
+opacity:.4;
+}
+
+.keypad{
+display:grid;
+grid-template-columns:repeat(3,90px);
+gap:18px;
+justify-content:center;
+}
+
+.key{
+width:85px;
+height:85px;
+border:none;
+border-radius:50%;
+font-size:32px;
+font-weight:bold;
+cursor:pointer;
+color:white;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(12px);
+box-shadow:0 0 20px rgba(255,20,147,.6);
+transition:.3s;
+}
+
+.key:hover{
+transform:scale(1.1);
+background:#ff1493;
+}
+
+.delete{
+background:#ff5c8a;
+}
